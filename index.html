@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF=8"/>
+        <meta name="viewport" content="width=width-device, initial-scale=1.0"/>
+        <link rel="stylesheet" href="style.css"/>
+        <title>Hair By Aggiie</title>
+    </head>
+    <body>
+        <header>
+            <h1>Hair By Aggiie</h1>
+            <nav>
+                <ul>
+                    <li><a href="active">HOME</a></li>
+                    <li><a href="#container">BOOK NOW</a></li>
+                </ul>
+            </nav>
+            <div id="main-content">
+                <h2>ELEVATE YOUR STYLE</h2>
+                <p>Get your hair done today and be Beautiful. click <a href="#container">BOOK NOW</a> and start your reservation..</p>
+            </div>
+            <div class="gallery">
+                <img src="images/image01.jpg" width="100" height="150" />
+                <img src="images/image02.jpg" width="100" height="150"/>
+                <img src="images/image03.jpg" width="100" height="150"/> </br>
+                <a class="button" href="gallery.html">VIEW MORE</a>
+            </div>
+        </header>
+        <main>
+            <div id="container" class="container">
+                <h2>HAIR BRAIDING APPOINTMENT</h2>
+                <form id="appointmentForm">
+                    <label for="name">FULL NAME</label>
+                    <input type="text" id="name" required/>
+                    <label for="style">Braids Style</label>
+                    <select id="style" required>
+                        <option value="">---select---</option>
+                        <option value="Box Braids">Box Braids</option>
+                        <option value="Boho Braids">Boho Braids</option>
+                        <option value="Tribal Braids">Tribal Braids</option>
+                        <option value="Twist">Twist</option>
+                        <option value="Straight Up">Straight Up</option>
+                        <option value="Straight Back">Straight Back</option>
+                        <option value="Essence">Essence</option>
+                        <option value="Wig installation">Wig installation</option>
+                    </select>
+                    <label for="date">Appointment Date</label>
+                    <input type="date" id="date" required/>
+                    <label for="time">Time</label>
+                    <input type="time" id="time" required/>
+                    <button type="submit">Book Appointment</button>
+                </form>
+                <div id="appointments">
+                    <h3>Upcoming Appointments</h3>
+                    <ul id="appointmentList"></ul>
+                </div>
+            </div>
+            <div class="about-us">
+                <h2>ABOUT ME</h2>
+                <p>This is where elegance and expertise intertwine. I am passionate about creating beautiful, personalised hairstyles that reflects your unique style. I'm dedicated in providing a luxurious and transformative experience, leaving you feeling confident and radiant... </p>
+                <a class="botton" href="about-us.html">READ MORE</a>
+            </div>
+        </main>
+        <footer id="main-footer">
+            <p>&copy;Hair By Aggiie. All rights reserved.</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

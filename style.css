@@ -1,0 +1,158 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box ;
+    background-color: #f4f4f4;
+}
+header{
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgb(7,106,126) 100%);
+    text-align: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+}
+h1{
+    float: left;
+    padding: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 30px;
+}
+nav ul{
+    float: right;
+    margin-right: 20px;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 20px;
+    margin: 0 5px;
+}
+nav ul li a{
+    color: #ffffff;
+    font-size: 17px;
+    padding: 7px 13px;
+    border-radius: 3px;
+}
+a.active,a:hover{
+    color: #fff;
+    font-weight: 100;
+    background: linear-gradient(90deg, rgba(2,0,2,0.21) 40%, rgba(0,242,255,0.238) 100%);
+    transition: .5s;
+    box-shadow: 1px 1px 1px 1px rgba(2,2,92,0.354);
+}
+#main-content{
+    padding: 50px;
+    font-size: 20px;
+    color: #fff;
+}
+#main-content h2{
+    color: #fff;
+    text-decoration: none;
+}
+#main-content a{
+    color: #ffffff;
+    padding: 7px 13px;
+    border-radius: 3px;
+}
+.gallery img{
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px;
+    width: 250px;
+    height: 250px;
+}
+.gallery img:hover{
+    box-shadow: 0 0 2px 1px rgba(0,140,186,0.5);
+}
+.gallery a, .about-us a{
+    margin-top: 50px;
+    padding: 12px;
+    width: 100%;
+    background-color: aqua;
+    color: black;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.container{
+    max-width: 600px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+h2,h3{
+    color: #333;
+    text-align: center;
+}
+form label{
+    display: block;
+    margin: 15px 0 5px;
+}
+form input, form select{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+button{
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    background-color: #ff69b4;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: #ff1493;
+}
+#appointment ul{
+    list-style: none;
+    padding: 0;
+}
+#appointment li{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.about-us p{
+    text-align: center;
+}
+#main-footer{
+    text-align: center;
+    padding: 2rem;
+    background: #333;
+    color: #fff;
+    margin-top: 2rem;
+}
+#content{
+    padding-top: 1px;
+    padding-bottom: 50px;
+}
+#info-box{
+    background-color: rgba(255,255,255,.8);
+    width: 90%;
+    margin: auto;
+    display: block;
+    margin-top: 80px;
+    padding: 10px;
+}
+#info-box img{
+    width: 450px;
+    height: 350px;
+    border-radius: 8px;
+}
+.image-gallery h2{
+    padding: 80px;
+    color: #ffffff;
+}
+.image-gallery img{
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px;
+    width: 150px;
+}
